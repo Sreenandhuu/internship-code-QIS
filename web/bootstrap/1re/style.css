@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(BATMAN.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}

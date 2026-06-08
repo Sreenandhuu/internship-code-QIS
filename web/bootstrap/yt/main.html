@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body class="bg-youtube-dark text-white">
+
+   
+    <nav class="navbar navbar-expand bg-youtube-dark border-bottom border-secondary py-2 px-3 sticky-top">
+        <div class="container-fluid">
+            
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-list fs-3 text-white cursor-pointer"></i>
+                <a class="navbar-brand d-flex align-items-center gap-1 text-white" href="#">
+                    <div class="yt-logo">
+                        <div class="play-icon"></div>
+                    </div>
+                    <span class="fw-bold">YouTube</span>
+                </a>
+            </div>
+
+            <div class="d-none d-md-flex flex-grow-1 mx-4" style="max-width: 600px;">
+                <div class="input-group">
+                    <input type="text" class="form-control bg-youtube-dark text-white border-secondary" placeholder="Search" style="border-radius: 20px 0 0 20px;">
+                    <button class="btn btn-secondary bg-youtube-dark border-secondary text-white" style="border-radius: 0 20px 20px 0;">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+                <button class="btn btn-dark rounded-circle ms-2 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                    <i class="bi bi-mic"></i>
+                </button>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-camera-reels fs-5 text-white d-none d-sm-block cursor-pointer"></i>
+                <i class="bi bi-bell fs-5 text-white d-none d-sm-block cursor-pointer"></i>
+                <div class="user-avatar">SR</div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+
+             <div class="col-auto p-0 bg-youtube-dark d-none d-lg-block" style="width: 240px;">                <div class="d-flex flex-column p-2" style="height: calc(100vh - 56px); overflow-y: auto;">
+             
+                    <div class="border-bottom border-secondary pb-2">
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-secondary rounded-3 active">
+                            <i class="bi bi-house-door-fill"></i>
+                            <span>Home</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-compass"></i>
+                            <span>Explore</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-fire"></i>
+                            <span>Trending</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-music-note"></i>
+                            <span>Music</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-camera-reels"></i>
+                            <span>Movies</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-controller"></i>
+                            <span>Gaming</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-newspaper"></i>
+                            <span>News</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-trophy"></i>
+                            <span>Sports</span>
+                        </a>
+                    </div>
+
+                    <div class="border-bottom border-secondary py-2">
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-collection"></i>
+                            <span>Library</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-clock-history"></i>
+                            <span>History</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-clock"></i>
+                            <span>Watch later</span>
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-3 p-2 text-white text-decoration-none bg-youtube-hover rounded-3">
+                            <i class="bi bi-hand-thumbs-up"></i>
+                            <span>Liked</span>
+                        </a>
+                    </div>
+
+                    <div class="py-2">
+                        <h6 class="text-white px-2 mb-2">SUBSCRIPTIONS</h6>
+                        <div class="d-flex align-items-center gap-3 p-2 cursor-pointer bg-youtube-hover rounded-3">
+                            <div class="channel-avatar" style="background: #00a2ff;">M</div>
+                            <span class="flex-grow-1">Music Lab</span>
+                            <span class="live-badge">LIVE</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 p-2 cursor-pointer bg-youtube-hover rounded-3">
+                            <div class="channel-avatar" style="background: #b5673b;">T</div>
+                            <span>TechWorld</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 p-2 cursor-pointer bg-youtube-hover rounded-3">
+                            <div class="channel-avatar" style="background: #27ae60;">G</div>
+                            <span>Gaming</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 p-2 cursor-pointer bg-youtube-hover rounded-3">
+                            <div class="channel-avatar" style="background: #e67e22;">C</div>
+                            <span>Cooking</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-auto text-secondary small">
+                        <div class="d-flex flex-wrap gap-2 p-2">
+                            <a href="#" class="text-secondary text-decoration-none">About</a>
+                            <a href="#" class="text-secondary text-decoration-none">Press</a>
+                            <a href="#" class="text-secondary text-decoration-none">Copyright</a>
+                            <a href="#" class="text-secondary text-decoration-none">Contact</a>
+                            <a href="#" class="text-secondary text-decoration-none">Creators</a>
+                        </div>
+                        <div class="p-2">© 2025 YouTube clone</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col p-0 bg-youtube-dark" style="height: calc(100vh - 56px); overflow-y: auto;">
+                
+                <div class="d-flex gap-2 p-3 flex-wrap border-bottom border-secondary">
+                    <span class="badge bg-light text-dark rounded-pill py-2 px-3 cursor-pointer">All</span>
+                    <span class="badge bg-secondary text-white rounded-pill py-2 px-3 cursor-pointer">Music</span>
+                    <span class="badge bg-secondary text-white rounded-pill py-2 px-3 cursor-pointer">Gaming</span>
+                    <span class="badge bg-secondary text-white rounded-pill py-2 px-3 cursor-pointer">Live</span>
+                    <span class="badge bg-secondary text-white rounded-pill py-2 px-3 cursor-pointer">Mixes</span>
+                    <span class="badge bg-secondary text-white rounded-pill py-2 px-3 cursor-pointer">Cooking</span>
+                    <span class="badge bg-secondary text-white rounded-pill py-2 px-3 cursor-pointer">Sports</span>
+                </div>
+
+                <div class="p-3">
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="CSS-Tutorial-copy.webp" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">12:34</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="width: 36px; height: 36px;">T</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Simple HTML & CSS tutorial</h6>
+                                        <p class="card-text small text-secondary mb-0">CodeMaster</p>
+                                        <p class="card-text small text-secondary">120K views • 2 days ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="hq720.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">6:18</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #d35400;">M</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Top hits 2025 (clean)</h6>
+                                        <p class="card-text small text-secondary mb-0">MusicMix</p>
+                                        <p class="card-text small text-secondary">345K views • 5 days ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="maxresdefault.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">1:02:15</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #27ae60;">G</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Live gameplay • new update</h6>
+                                        <p class="card-text small text-secondary mb-0">GamingZone</p>
+                                        <p class="card-text small text-secondary">50K watching</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="download.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">10:22</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #e67e22;">C</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Easy pasta recipe</h6>
+                                        <p class="card-text small text-secondary mb-0">Simple Cooking</p>
+                                        <p class="card-text small text-secondary">800K views • 1 week ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="aana.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">10:40</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar">T</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">komban aana kuttapa</h6>
+                                        <p class="card-text small text-secondary mb-0">babys song</p>
+                                        <p class="card-text small text-secondary">1.2M views • 5 years ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="pooram2.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">54:38</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #d35400;">M</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Pooram Festivals of Kerala</h6>
+                                        <p class="card-text small text-secondary mb-0">larg fest</p>
+                                        <p class="card-text small text-secondary">2.1M views • 1 years ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="war.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">3:32:25</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #27ae60;">G</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">WW3?</h6>
+                                        <p class="card-text small text-secondary mb-0">whats going</p>
+                                        <p class="card-text small text-secondary">2K watching</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <div class="position-relative">
+                                    <img src="avatar.jpg" class="card-img-top" alt="thumb" style="height: 150px; object-fit: cover;">
+                                    <span class="duration-badge">12:55</span>
+                                </div>
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #e67e22;">C</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Avatar: Fire and Ash</h6>
+                                        <p class="card-text small text-secondary mb-0">Official Trailer</p>
+                                        <p class="card-text small text-secondary">14M views • 1 week ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="text-white mt-5 mb-3">Shorts</h5>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <img src="s1.jpg" class="card-img-top" alt="short" style="height: 300px; object-fit: cover;">
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar">T</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">exploring</h6>
+                                        <p class="card-text small text-secondary">2M views</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <img src="s2.jpg" class="card-img-top" alt="short" style="height: 300px; object-fit: cover;">
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #d35400;">M</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Top 5 programinglang</h6>
+                                        <p class="card-text small text-secondary">345K views</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <img src="s3.jpg" class="card-img-top" alt="short" style="height: 300px; object-fit: cover;">
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #27ae60;">G</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">Vertical Farming</h6>
+                                        <p class="card-text small text-secondary">50K views</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card bg-black text-white border-0 cursor-pointer">
+                                <img src="s4.jpg" class="card-img-top" alt="short" style="height: 300px; object-fit: cover;">
+                                <div class="card-body d-flex gap-2 p-2">
+                                    <div class="channel-avatar" style="background: #e67e22;">C</div>
+                                    <div>
+                                        <h6 class="card-title mb-1">summer forest</h6>
+                                        <p class="card-text small text-secondary">430K views</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

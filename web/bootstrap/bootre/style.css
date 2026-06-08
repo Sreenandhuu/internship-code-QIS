@@ -1,0 +1,39 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+     width: 100%;
+     height: 100vh;
+
+    background:linear-gradient(
+                to top,
+                rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)
+                ),
+                url("BATMAN.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+
+}
+html,body{
+    height: 100%;
+   
+
+}
+.nav-link,.nav-item{
+    color: aliceblue;
+}
+
+.card {
+    background:  linear-gradient(
+                to top,
+                rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)
+                );
+
+}
